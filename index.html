@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Farine — Artisan Bakery</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts: Playfair Display + DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-icon">🥐</span>
+        <span>La Farine</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#products" class="nav-link">Products</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#reviews" class="nav-link">Reviews</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="https://wa.me/919999999999" target="_blank" class="whatsapp-btn nav-whatsapp">
+        <i data-lucide="message-circle"></i>
+        WhatsApp Us
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Handcrafted with Love, Baked Fresh Daily</p>
+      <h1 class="hero-headline">
+        Where Every Bite<br />
+        Tells a <em>Sweet Story</em>
+      </h1>
+      <p class="hero-sub">Artisan cakes, pastries, and breads made from the finest ingredients — customized just for you.</p>
+      <div class="hero-cta">
+        <a href="#products" class="btn btn-primary">Order Now</a>
+        <a href="#menu" class="btn btn-outline">Explore Menu</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">500+</span><span class="stat-label">Happy Customers</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">50+</span><span class="stat-label">Unique Recipes</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">8+</span><span class="stat-label">Years Baking</span></div>
+      </div>
+    </div>
+    <div class="hero-image-wrap">
+      <div class="hero-image-ring"></div>
+      <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600&q=80" alt="Beautiful layered cake" class="hero-img" />
+      <div class="hero-badge">
+        <span class="badge-icon">⭐</span>
+        <span class="badge-text">4.9 Rating</span>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll to explore</span>
+      <i data-lucide="chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- ===== FEATURED PRODUCTS ===== -->
+  <section class="section featured-products" id="products">
+    <div class="section-header">
+      <p class="section-eyebrow">Our Bestsellers</p>
+      <h2 class="section-title">Featured <em>Creations</em></h2>
+      <p class="section-sub">Each item is crafted fresh to order — no two are ever exactly alike.</p>
+    </div>
+    <div class="products-grid" id="productsGrid">
+      <!-- Cards injected by JS -->
+    </div>
+  </section>
+
+  <!-- ===== MENU GRID ===== -->
+  <section class="section menu-section" id="menu">
+    <div class="section-header">
+      <p class="section-eyebrow">Full Selection</p>
+      <h2 class="section-title">Our <em>Menu</em></h2>
+    </div>
+    <div class="menu-tabs" id="menuTabs">
+      <button class="menu-tab active" data-category="all">All Items</button>
+      <button class="menu-tab" data-category="cakes">Cakes</button>
+      <button class="menu-tab" data-category="pastries">Pastries</button>
+      <button class="menu-tab" data-category="breads">Breads</button>
+      <button class="menu-tab" data-category="drinks">Drinks</button>
+    </div>
+    <div class="menu-grid" id="menuGrid">
+      <!-- Injected by JS -->
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section about-section" id="about">
+    <div class="about-image-col">
+      <div class="about-img-wrap">
+        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=80" alt="Baker at work" />
+        <div class="about-accent-card">
+          <span class="accent-icon">🏆</span>
+          <div>
+            <strong>Award Winning</strong>
+            <span>Best Bakery 2023</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="about-content-col">
+      <p class="section-eyebrow">Our Story</p>
+      <h2 class="section-title">Baked with <em>Passion</em><br />Since 2015</h2>
+      <p class="about-text">La Farine began as a tiny home kitchen in Chennai, born from a grandmother's cherished recipe book. Today, we serve hundreds of happy customers — but every loaf, tart, and tier cake is still made by hand, with patience and love.</p>
+      <p class="about-text">We source only the finest ingredients: Belgian chocolate, real vanilla pods, and locally-milled flours. No shortcuts. No preservatives. Just pure, honest baking.</p>
+      <ul class="about-perks">
+        <li><i data-lucide="check-circle"></i> 100% Fresh, Same-Day Baking</li>
+        <li><i data-lucide="check-circle"></i> Fully Customizable Orders</li>
+        <li><i data-lucide="check-circle"></i> Allergen-Friendly Options Available</li>
+        <li><i data-lucide="check-circle"></i> Free Delivery Above ₹1500</li>
+      </ul>
+      <a href="#contact" class="btn btn-primary">Get in Touch</a>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY ===== -->
+  <section class="section gallery-section" id="gallery">
+    <div class="section-header">
+      <p class="section-eyebrow">Visual Feast</p>
+      <h2 class="section-title">Our <em>Gallery</em></h2>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item tall">
+        <img src="https://images.unsplash.com/photo-1519869325930-281384150729?w=500&q=80" alt="Croissants" loading="lazy" />
+        <div class="gallery-overlay"><span>Croissants</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=500&q=80" alt="Birthday Cake" loading="lazy" />
+        <div class="gallery-overlay"><span>Birthday Cakes</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=500&q=80" alt="Bread" loading="lazy" />
+        <div class="gallery-overlay"><span>Artisan Bread</span></div>
+      </div>
+      <div class="gallery-item wide">
+        <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=700&q=80" alt="Macarons" loading="lazy" />
+        <div class="gallery-overlay"><span>French Macarons</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=500&q=80" alt="Pastries" loading="lazy" />
+        <div class="gallery-overlay"><span>Petit Fours</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=500&q=80" alt="Cupcakes" loading="lazy" />
+        <div class="gallery-overlay"><span>Cupcakes</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== REVIEWS ===== -->
+  <section class="section reviews-section" id="reviews">
+    <div class="section-header">
+      <p class="section-eyebrow">What People Say</p>
+      <h2 class="section-title">Customer <em>Love</em></h2>
+    </div>
+    <div class="reviews-grid" id="reviewsGrid">
+      <!-- Injected by JS -->
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section contact-section" id="contact">
+    <div class="section-header">
+      <p class="section-eyebrow">Find Us</p>
+      <h2 class="section-title">Get in <em>Touch</em></h2>
+    </div>
+    <div class="contact-wrapper">
+      <div class="contact-info">
+        <div class="contact-card">
+          <i data-lucide="map-pin"></i>
+          <div>
+            <strong>Visit Us</strong>
+            <span>12, Baker Street, T. Nagar, Chennai — 600017</span>
+          </div>
+        </div>
+        <div class="contact-card">
+          <i data-lucide="clock"></i>
+          <div>
+            <strong>Opening Hours</strong>
+            <span>Mon–Sat: 8am – 9pm<br/>Sunday: 9am – 6pm</span>
+          </div>
+        </div>
+        <div class="contact-card">
+          <i data-lucide="phone"></i>
+          <div>
+            <strong>Call / WhatsApp</strong>
+            <span>+91 99999 99999</span>
+          </div>
+        </div>
+        <div class="contact-card">
+          <i data-lucide="mail"></i>
+          <div>
+            <strong>Email Us</strong>
+            <span>hello@lafarine.in</span>
+          </div>
+        </div>
+        <a href="https://wa.me/919999999999" target="_blank" class="btn btn-whatsapp">
+          <i data-lucide="message-circle"></i>
+          Order via WhatsApp
+        </a>
+      </div>
+      <div class="contact-form-wrap">
+        <form class="contact-form" id="contactForm">
+          <h3>Send a Message</h3>
+          <div class="form-group">
+            <label for="cName">Your Name</label>
+            <input type="text" id="cName" placeholder="e.g. Priya Sharma" required />
+          </div>
+          <div class="form-group">
+            <label for="cEmail">Email Address</label>
+            <input type="email" id="cEmail" placeholder="you@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="cMsg">Message</label>
+            <textarea id="cMsg" rows="4" placeholder="Tell us about your order or query…" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="nav-logo">
+          <span class="logo-icon">🥐</span>
+          <span>La Farine</span>
+        </a>
+        <p>Handcrafted with love every single morning. Taste the difference that care makes.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+          <a href="https://wa.me/919999999999" aria-label="WhatsApp"><i data-lucide="message-circle"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Our Specialties</h4>
+        <ul>
+          <li><a href="#menu">Custom Cakes</a></li>
+          <li><a href="#menu">Wedding Tiers</a></li>
+          <li><a href="#menu">Artisan Breads</a></li>
+          <li><a href="#menu">French Pastries</a></li>
+          <li><a href="#menu">Gift Hampers</a></li>
+        </ul>
+      </div>
+      <div class="footer-newsletter">
+        <h4>Stay Sweet</h4>
+        <p>Subscribe for new flavours and exclusive offers.</p>
+        <div class="newsletter-form">
+          <input type="email" placeholder="your@email.com" />
+          <button class="btn btn-primary">Join</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 La Farine Artisan Bakery. All rights reserved.</span>
+      <span>Made with ❤️ in Chennai</span>
+    </div>
+  </footer>
+
+  <!-- ===== ORDER MODAL ===== -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="orderModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">
+        <i data-lucide="x"></i>
+      </button>
+      <div class="modal-header">
+        <img src="" alt="" id="modalProductImg" />
+        <div>
+          <h3 id="modalTitle">Customize Your Order</h3>
+          <p id="modalProductName" class="modal-product-name"></p>
+          <p id="modalProductPrice" class="modal-product-price"></p>
+        </div>
+      </div>
+      <form class="modal-form" id="orderForm" novalidate>
+
+        <!-- Quantity -->
+        <div class="form-group">
+          <label>Quantity</label>
+          <div class="qty-control">
+            <button type="button" class="qty-btn" id="qtyMinus">−</button>
+            <span id="qtyValue">1</span>
+            <button type="button" class="qty-btn" id="qtyPlus">+</button>
+          </div>
+        </div>
+
+        <!-- Size -->
+        <div class="form-group">
+          <label>Size</label>
+          <div class="option-pills" id="sizePills">
+            <label class="pill"><input type="radio" name="size" value="Small" /> Small</label>
+            <label class="pill"><input type="radio" name="size" value="Medium" checked /> Medium</label>
+            <label class="pill"><input type="radio" name="size" value="Large" /> Large</label>
+          </div>
+        </div>
+
+        <!-- Flavor -->
+        <div class="form-group">
+          <label>Flavor</label>
+          <div class="option-pills" id="flavorPills">
+            <label class="pill"><input type="radio" name="flavor" value="Chocolate" checked /> Chocolate</label>
+            <label class="pill"><input type="radio" name="flavor" value="Vanilla" /> Vanilla</label>
+            <label class="pill"><input type="radio" name="flavor" value="Strawberry" /> Strawberry</label>
+            <label class="pill"><input type="radio" name="flavor" value="Red Velvet" /> Red Velvet</label>
+            <label class="pill"><input type="radio" name="flavor" value="Butterscotch" /> Butterscotch</label>
+          </div>
+        </div>
+
+        <!-- Add-ons -->
+        <div class="form-group">
+          <label>Add-ons</label>
+          <div class="addons-list">
+            <label class="addon-item">
+              <input type="checkbox" name="addon" value="Extra Cream" />
+              <span class="addon-box"></span>
+              Extra Cream <small>+₹50</small>
+            </label>
+            <label class="addon-item">
+              <input type="checkbox" name="addon" value="Chocolate Topping" />
+              <span class="addon-box"></span>
+              Chocolate Topping <small>+₹80</small>
+            </label>
+            <label class="addon-item">
+              <input type="checkbox" name="addon" value="Message on Cake" id="msgOnCakeCheck" />
+              <span class="addon-box"></span>
+              Message on Cake <small>+₹30</small>
+            </label>
+            <label class="addon-item">
+              <input type="checkbox" name="addon" value="Candles & Decor" />
+              <span class="addon-box"></span>
+              Candles & Decor <small>+₹60</small>
+            </label>
+          </div>
+        </div>
+
+        <!-- Cake Message -->
+        <div class="form-group" id="cakeMessageGroup" style="display:none;">
+          <label for="cakeMessage">Message on Cake</label>
+          <input type="text" id="cakeMessage" placeholder="e.g. Happy Birthday Priya! 🎂" maxlength="60" />
+        </div>
+
+        <!-- Customer Info -->
+        <div class="form-row">
+          <div class="form-group">
+            <label for="custName">Your Name *</label>
+            <input type="text" id="custName" placeholder="Full name" required />
+          </div>
+          <div class="form-group">
+            <label for="custPhone">Phone Number *</label>
+            <input type="tel" id="custPhone" placeholder="+91 XXXXX XXXXX" required />
+          </div>
+        </div>
+
+        <div class="modal-footer">
+          <div class="price-summary">
+            <span>Estimated Total:</span>
+            <strong id="estimatedPrice">₹0</strong>
+          </div>
+          <button type="submit" class="btn btn-whatsapp full-width">
+            <i data-lucide="message-circle"></i>
+            Send Order via WhatsApp
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===== TOAST ===== -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
